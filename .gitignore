@@ -223,7 +223,5 @@ __marimo__/
 # Generated analysis outputs
 outputs/
 .DS_Store
-data/baseline_training.joblib
-data/random_forest_training.joblib
-data/embeddings_logistic_training.joblib
-data/tfidf_test_results.joblib
+data/*.joblib
+data/school_embeddings
